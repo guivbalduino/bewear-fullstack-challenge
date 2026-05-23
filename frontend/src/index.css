@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-brand-purple: #6344F5;
+  --color-brand-purpleDark: #5236FF;
+  --color-brand-purpleHover: #4024E6;
+  --color-brand-dark: #000000;
+  --color-brand-lightGray: #F4F4F4;
+  --color-brand-bg: #F9F9F9;
+  --color-brand-border: #EAEAEA;
+  --color-brand-blue: #4F46E5;
+  --color-brand-indigo: #5831E3;
+  --color-brand-indigoHover: #4a28c4;
+  
+  --color-primary: #000000;
+  --color-pure-white: #FFFFFF;
+  --color-pure-black: #000000;
+  --color-high-gray: #F4F4F4;
+  --color-surface: #f9f9f9;
+  --color-surface-dim: #dadada;
+  --color-on-surface: #1b1b1b;
+  --color-on-surface-variant: #4c4546;
+  --color-outline-variant: #cfc4c5;
+  --color-secondary-container: #dfe0e0;
+  --color-on-primary-container: #848484;
+
+  --spacing-gutter-desktop: 16px;
+  --spacing-stack-md: 32px;
+  --spacing-stack-lg: 36px;
+  --spacing-margin-desktop: 44px;
+
+  --font-anton: "Anton", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Anton", sans-serif;
+  --font-headline-lg: "Anton", sans-serif;
+  --font-headline-md: "Anton", sans-serif;
+  --font-body-md: "Inter", sans-serif;
+  --font-body-lg: "Inter", sans-serif;
+  --font-label-caps: "Inter", sans-serif;
+  --font-label-md: "Inter", sans-serif;
+}
+
+@utility size-btn {
+  @apply border border-gray-200 rounded-xl text-center transition-all duration-200 font-medium;
+}
+@utility size-btn-hover {
+  @apply border-black;
+}
+@utility size-btn-selected {
+  @apply border-black bg-black text-white;
+}
+
+@utility color-swatch {
+  @apply rounded-xl overflow-hidden bg-brand-bg border border-transparent transition-all duration-200;
+}
+@utility color-swatch-hover {
+  @apply opacity-80;
+}
+@utility color-swatch-selected {
+  box-shadow: 0 0 0 2px #fff, 0 0 0 4px #111;
+}
+
+@utility btn-primary {
+  @apply bg-brand-blue text-white transition-colors duration-200 font-medium rounded-full;
+}
+@utility btn-secondary {
+  @apply bg-white border border-gray-200 text-black transition-colors duration-200 font-medium rounded-full;
+}
+
+body {
+  @apply bg-white text-black antialiased;
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Anton', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+/* Custom scrollbar for minimalist look */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #FFFFFF;
+}
+::-webkit-scrollbar-thumb {
+  background: #000000;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom typography classes */
+.hero-title-main {
+  font-size: clamp(3rem, 10vw, 12rem);
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+}
+
+.hero-glass-button {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+}
+.hero-glass-button:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+/* Layout adjustments to match visual reference */
+.product-card-image {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.hero-container {
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.section-spacing {
+  margin-top: clamp(3rem, 8vw, 8rem);
+  margin-bottom: clamp(3rem, 8vw, 8rem);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+  font-size: 20px;
+  display: inline-block;
+  vertical-align: middle;
+}
